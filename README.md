@@ -26,7 +26,15 @@ Un examen de práctica. Pega tus apuntes debajo:
 Hazme un examen de práctica con estos apuntes: 3 preguntas cortas y, al final, las respuestas. Usa solo lo que dicen los apuntes.
 ```
 
-Entender un documento. Toca el botón +, escoge un PDF y escribe:
+Entender un contrato. Pega el texto del contrato debajo:
+
+```
+Explícame este contrato en palabras sencillas: cuánto pago al mes, qué me puede salir caro y cuándo debo avisar si me quiero ir. Usa solo lo que dice el contrato.
+```
+
+Busca cada dato en el contrato antes de firmar: la IA se equivoca a veces y no reemplaza a un abogado.
+
+Preguntar por un PDF. Toca el botón +, escoge un PDF y escribe:
 
 ```
 Explícame en una frase la parte de la renovación.
@@ -34,7 +42,7 @@ Explícame en una frase la parte de la renovación.
 
 ## Qué tan rápida es
 
-La probé el 26 de diciembre de 2026 en un Mac con 24 GB de memoria, con el wifi apagado. El examen salió en 13 segundos con la IA ya abierta; en otra prueba tardó 26. Con menos memoria puede tardar bastante más.
+La probé el 26 de diciembre de 2026 en un Mac con 24 GB de memoria, con el wifi apagado. El examen salió en 13 segundos con la IA ya abierta; en otra prueba tardó 26. El 30 de diciembre explicó un contrato corto, inventado, en 20 segundos, contando lo que tardó en abrirse el modelo. Con menos memoria puede tardar bastante más.
 
 ## Antes de confiar en ella
 
